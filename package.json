@@ -1,0 +1,9 @@
+{
+  "name": "u-anii-rapid-btc-call-sprint-5befcdb8",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-line Bitcoin price call for the make.fun Rapid BTC Call Sprint.",
+  "license": "MIT",
+  "scripts": { "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts" }
+}
